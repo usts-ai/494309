@@ -1,0 +1,14 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #003366;
+}
+
+::selection {
+  background: rgba(0, 201, 255, 0.35);
+  color: #003366;
+}
